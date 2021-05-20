@@ -1,4 +1,4 @@
-# Samansättning
+# Sammansättning
 
 FIDUS Styrgrupp består för närvarande av
 
