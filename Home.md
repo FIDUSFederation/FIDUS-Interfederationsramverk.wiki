@@ -1,2 +1,2 @@
-[Styrgrupp](Styrgrupp)
-[Federationsråd](Federationsråd)
+* [Styrgrupp](Styrgrupp)
+* [Federationsråd](Federationsråd)
