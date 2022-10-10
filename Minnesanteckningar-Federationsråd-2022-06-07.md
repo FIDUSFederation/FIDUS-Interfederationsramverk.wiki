@@ -57,8 +57,9 @@ Universitet- och högskolerådet
 ### Beskrivning av tjänsten
 Beda samlar in examen och slutbetyg från gymnasial utbildning och levererar dem till antagningssystemet NyA som används för antagningen till svenska universitet och högskolor.
 
-Beda levererar också betygsdata till statistikmyndigheten SCB och till Sveriges kommuner för uppföljningen inom KAA (kommunala aktivitetsansvaret). 
-Tjänstens målgrupp relaterat till FIDUS
+Beda levererar också betygsdata till statistikmyndigheten SCB och till Sveriges kommuner för uppföljningen inom KAA (kommunala aktivitetsansvaret).
+
+### Tjänstens målgrupp relaterat till FIDUS
 * Personal vid skolhuvudmän med ansvar att rapportera in betyg till den nationella betygsdatabasen
 
 ### Syfte för anslutning till FIDUS
