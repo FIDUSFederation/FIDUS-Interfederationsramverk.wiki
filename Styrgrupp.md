@@ -2,9 +2,9 @@
 
 FIDUS Styrgrupp består för närvarande av
 
-- Staffan Hagnell, Internetstiftelsen
-- Claes-Håkan Johansson, Skolverket
+- Annika Braddon, Skolverket
 - Leif Johansson, Sunet
+- Anna Kelly, Internetstiftelsen
 
 Styrgruppen möts vid behov och beslutar i frågor som förbereds av [Federationsrådet](Federationsrådet).
 
