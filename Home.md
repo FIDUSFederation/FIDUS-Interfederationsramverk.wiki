@@ -1,2 +1,1 @@
-* [Styrgrupp](Styrgrupp)
-* [Federationsråd](Federationsråd)
+Styrgruppen protokoll och federationenrådets minnesanteckningar är flyttade till egna repositories.
