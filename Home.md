@@ -1,1 +1,1 @@
-Styrgruppen protokoll och federationenrådets minnesanteckningar är flyttade till egna repositories.
+Styrgruppen protokoll och federationsrådets minnesanteckningar är flyttade till egna repositories.
